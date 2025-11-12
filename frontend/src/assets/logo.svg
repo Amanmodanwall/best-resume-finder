@@ -1,0 +1,10 @@
+<svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5a4"></stop>
+      <stop offset="100%" stop-color="#6366f1"></stop>
+    </linearGradient>
+  </defs>
+  <circle cx="75" cy="75" r="70" fill="url(#grad)"></circle>
+  <text x="50%" y="55%" font-size="32" font-family="sans-serif" fill="white" text-anchor="middle" dy=".3em">BRF</text>
+</svg>
